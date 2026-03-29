@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kelly Venesky | Links</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #6a0dad, #b19cd9);
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 400px;
+      margin: auto;
+    }
+
+    img {
+      width: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      margin-bottom: 5px;
+    }
+
+    p {
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .link {
+      display: block;
+      background: white;
+      color: #6a0dad;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .link:hover {
+      background: #eee;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <img src="https://via.placeholder.com/120" alt="Profile Picture">
+
+  <h1>Kelly Venesky</h1>
+  <p>IT Student | Creator | Crochet Artist 🧶</p>
+
+  <a class="link" href="#" target="_blank">LinkedIn</a>
+  <a class="link" href="#" target="_blank">TikTok (Crochet)</a>
+  <a class="link" href="#" target="_blank">My Crochet Shop (Coming Soon)</a>
+  <a class="link" href="#" target="_blank">Certifications (Credly)</a>
+  <a class="link" href="#" target="_blank">Email Me</a>
+
+</div>
+
+</body>
+</html>
